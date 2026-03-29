@@ -36,7 +36,12 @@
 </ul>
 
 <h2>2. ネットワーク通信</h2>
-<p>本アプリは IOST ブロックチェーンのパブリックノード（<code>https://api.iost.io</code>）とのみ通信します。送信される情報はすべてブロックチェーンの性質上公開されるトランザクションデータのみです。お客様を特定できる個人情報は含まれません。</p>
+<p>本アプリは以下のサービスと通信します。いずれもお客様を特定できる個人情報は送信されません。</p>
+<ul>
+  <li><strong>IOST ブロックチェーンノード（<code>api.iost.io</code>）</strong>：残高照会・トランザクション送信</li>
+  <li><strong>IOSTScan（<code>iostscan.com</code>）</strong>：投票機能のプロデューサー一覧取得</li>
+  <li><strong>CoinGecko（<code>api.coingecko.com</code>）</strong>：IOST の参考価格（JPY）取得</li>
+</ul>
 
 <h2>3. 第三者への情報提供</h2>
 <p>本アプリはいかなる第三者にもユーザーの情報を提供しません。広告 SDK・分析 SDK・クラッシュレポート SDK はいずれも組み込まれていません。</p>
